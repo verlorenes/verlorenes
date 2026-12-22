@@ -1,5 +1,5 @@
 {
- "key": "543ac45",
+ "key": "cfbc1106",
  "stars": 0,
  "contributions": 35,
  "repos": 23,
@@ -106,9 +106,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
